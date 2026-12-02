@@ -73,7 +73,7 @@ export function trackCourseVideoPlay(): void {
 }
 
 /** À appeler uniquement après confirmation réelle de paiement (pas au clic). */
-export function trackPurchase(value = 600, currency = "MAD"): void {
+export function trackPurchase(value = 500, currency = "MAD"): void {
   safeFbq("track", "Purchase", { value, currency });
 }
 

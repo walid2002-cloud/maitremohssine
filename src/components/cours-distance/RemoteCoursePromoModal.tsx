@@ -10,7 +10,8 @@ import {
   getRemoteCourseEnrollmentWhatsApp,
   getRemoteCoursePromoWhatsAppLink,
 } from "@/data/publicLinks";
-import { detectTrafficSource, submitLead } from "@/lib/leads";
+import { BLACK_FRIDAY_LEAD_SOURCE } from "@/lib/blackFriday";
+import { submitLead } from "@/lib/leads";
 import {
   isCourseDistanceRoute,
   trackCourseDistanceLeadSuccess,
@@ -120,7 +121,7 @@ export default function RemoteCoursePromoModal() {
         telephone: phone,
         filiere: "—",
         ville: city,
-        source: detectTrafficSource(),
+        source: BLACK_FRIDAY_LEAD_SOURCE,
         page: window.location.pathname,
         company,
         formOpenedAt: openedAt.current,

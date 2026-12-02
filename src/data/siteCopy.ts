@@ -187,11 +187,12 @@ export const siteCopy = {
       empty: "Aucun centre ne correspond à ta recherche.",
     },
     remotePage: {
-      badge: "Les inscriptions sont ouvertes 🎓",
+      badge: "BLACK FRIDAY : VALABLE JUSQU’AU 08 DÉCEMBRE",
       title: "Les Cours à Distance avec les meilleurs professeurs du Maroc 🇲🇦",
+      titleTagline: "SUPER PROMO 1BAC : الجهوي في الجيب",
       description:
         "Préparez vos examens avec des cours structurés, des explications détaillées, des exercices et des examens corrigés.",
-      offer: "🔥 Offre spéciale : 600 DH au lieu de 1200 DH",
+      offer: "🔥 Offre spéciale : 500 DH au lieu de 1200 DH",
       heroCta: "Je veux m’inscrire",
       promoModal: {
         cohortLabel: "BLACK FRIDAY • 1ère BAC",
@@ -237,15 +238,44 @@ export const siteCopy = {
         whatsapp: "06 12 34 56 78",
         villeLabel: "Ville",
         ville: "Ex. Casablanca, Rabat…",
-        submitMain: "M’inscrire à 600 DH",
+        submitMain: "M’inscrire à 500 DH",
         submitSub: "Recevoir la confirmation sur WhatsApp",
         pricing: {
-          urgency: "Le tarif augmente bientôt :",
+          urgency: "Offre valable jusqu’au 08 décembre",
           pastPeriod: "Tarif standard",
           pastPrice: "1200 DH",
-          currentPeriod: "Offre promo — inscriptions ouvertes",
-          currentPrice: "600 DH",
+          currentPeriod: "Offre Black Friday",
+          currentPrice: "500 DH",
+          countdown: {
+            days: "Jours",
+            hours: "Heures",
+            minutes: "Min.",
+            seconds: "Sec.",
+            ended: "L’offre Black Friday est terminée.",
+          },
         },
+      },
+      packSection: {
+        title: "Ce que contient le pack",
+        subtitle: "Français, Maths et matières littéraires — tout pour préparer ton régional.",
+        cards: [
+          {
+            badge: "Pack année",
+            title: "FRANÇAIS",
+            description:
+              "Analyse des œuvres – Langue et grammaire – Production écrite",
+          },
+          {
+            badge: "1er semestre",
+            title: "MATH",
+            description: "Explication des cours – Exercices – Examens corrigés",
+          },
+          {
+            badge: "2e semestre",
+            title: "المواد الأدبية",
+            description: "اللغة العربية – الاجتماعيات – التربية الإسلامية",
+          },
+        ],
       },
       testimonials: {
         title: "Ils nous font confiance ❤️",
@@ -263,13 +293,17 @@ export const siteCopy = {
             q: "Quelles sont les matières littéraires disponibles ?",
             hint: "المواد الأدبية — اللغة العربية · الإجتماعيات · التربية الإسلامية",
           },
-          { q: "Comment payer ?" },
+          {
+            q: "Comment payer ?",
+            answer:
+              "Offre Black Friday : 500 DH au lieu de 1200 DH (valable jusqu’au 08 décembre). Inscrivez-vous via le formulaire ou envoyez « BLACK FRIDAY » sur WhatsApp : l’équipe vous explique le paiement.",
+          },
         ],
       },
       finalCta: {
         title: "Prêt à commencer ? 🎓",
         subtitle: "Inscrivez-vous maintenant et commencez votre préparation.",
-        price: "1200 DH → 600 DH",
+        price: "1200 DH → 500 DH",
         button: "JE M’INSCRIS MAINTENANT",
       },
     },
@@ -523,11 +557,12 @@ export const siteCopy = {
       empty: "ما كاين حتى مركز بهاد البحث.",
     },
     remotePage: {
-      badge: "التسجيل مفتوح 🎓",
+      badge: "BLACK FRIDAY : صالح حتى 08 دجنبر",
       title: "الدروس عن بعد مع أحسن الأساتذة فالمغرب 🇲🇦",
+      titleTagline: "SUPER PROMO 1BAC : الجهوي في الجيب",
       description:
         "حضّر الامتحانات بدروس منظمة، شروحات مفصلة، تمارين وامتحانات مصححة.",
-      offer: "🔥 عرض خاص : 600 درهم بدل 1200 درهم",
+      offer: "🔥 عرض خاص : 500 درهم بدل 1200 درهم",
       heroCta: "بغيت نسجل",
       promoModal: {
         cohortLabel: "BLACK FRIDAY • 1ère BAC",
@@ -572,15 +607,44 @@ export const siteCopy = {
         whatsapp: "06 12 34 56 78",
         villeLabel: "المدينة",
         ville: "مثال : الدار البيضاء، الرباط…",
-        submitMain: "نسجل ب 600 درهم",
+        submitMain: "نسجل ب 500 درهم",
         submitSub: "توصل بالتأكيد على واتساب",
         pricing: {
-          urgency: "الثمن غادي يطلع قريب :",
+          urgency: "العرض صالح حتى 08 دجنبر",
           pastPeriod: "الثمن العادي",
           pastPrice: "1200 درهم",
-          currentPeriod: "عرض promo — التسجيل مفتوح",
-          currentPrice: "600 درهم",
+          currentPeriod: "عرض Black Friday",
+          currentPrice: "500 درهم",
+          countdown: {
+            days: "أيام",
+            hours: "ساعات",
+            minutes: "دقائق",
+            seconds: "ثواني",
+            ended: "انتهى عرض Black Friday.",
+          },
         },
+      },
+      packSection: {
+        title: "شنو كاين فالباك",
+        subtitle: "Français، Maths والمواد الأدبية — كلشي باش تحضر الجهوي.",
+        cards: [
+          {
+            badge: "باك السنة",
+            title: "FRANÇAIS",
+            description:
+              "Analyse des œuvres – Langue et grammaire – Production écrite",
+          },
+          {
+            badge: "الدورة الأولى",
+            title: "MATH",
+            description: "Explication des cours – Exercices – Examens corrigés",
+          },
+          {
+            badge: "الدورة الثانية",
+            title: "المواد الأدبية",
+            description: "اللغة العربية – الاجتماعيات – التربية الإسلامية",
+          },
+        ],
       },
       testimonials: {
         title: "كيتثقوا فينا ❤️",
@@ -597,13 +661,17 @@ export const siteCopy = {
             q: "شنو المواد الأدبية المتوفرة؟",
             hint: "المواد الأدبية — اللغة العربية · الإجتماعيات · التربية الإسلامية",
           },
-          { q: "كيفاش ندفع؟" },
+          {
+            q: "كيفاش ندفع؟",
+            answer:
+              "عرض Black Friday : 500 درهم بدل 1200 درهم (حتى 08 دجنبر). سجل فالفورمولاير أو صيفط « BLACK FRIDAY » على واتساب والفريق غادي يشرح ليك الدفع.",
+          },
         ],
       },
       finalCta: {
         title: "واش راك مستعد تبدا ؟ 🎓",
         subtitle: "سجل دابا وابدا التحضير ديالك.",
-        price: "1200 → 600 درهم",
+        price: "1200 → 500 درهم",
         button: "نسجل دابا",
       },
     },

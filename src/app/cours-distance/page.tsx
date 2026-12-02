@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useCopy } from "@/context/LanguageContext";
 import RemoteEnrollmentSection from "@/components/cours-distance/RemoteEnrollmentSection";
+import RemotePackSection from "@/components/cours-distance/RemotePackSection";
 import RemoteVideoFaq from "@/components/cours-distance/RemoteVideoFaq";
 import RemotePromoFlyer from "@/components/cours-distance/RemotePromoFlyer";
 import RemoteTestimonials from "@/components/cours-distance/RemoteTestimonials";
@@ -20,6 +21,9 @@ export default function RemotePage() {
           {t.badge}
         </p>
         <h1 className="mt-4 text-3xl font-black leading-tight sm:text-5xl">{t.title}</h1>
+        <p className="mx-auto mt-3 max-w-2xl text-sm font-bold tracking-wide text-gold sm:text-base">
+          {t.titleTagline}
+        </p>
         <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/70 sm:text-lg">
           {t.description}
         </p>
@@ -29,6 +33,8 @@ export default function RemotePage() {
       <DemoVideo showFooterCta />
 
       <RemotePromoFlyer />
+
+      <RemotePackSection />
 
       <RemoteEnrollmentSection />
 

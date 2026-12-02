@@ -54,6 +54,9 @@ export default function RemoteVideoFaq() {
                 {item.q}
               </AccordionTrigger>
               <AccordionContent className="pb-6">
+                {"answer" in item && item.answer ? (
+                  <p className="mb-4 text-sm leading-relaxed text-white/70">{item.answer}</p>
+                ) : null}
                 <motion.div
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}

@@ -4,7 +4,9 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { AlertTriangle } from "lucide-react";
 import { useCopy } from "@/context/LanguageContext";
 import { getRemoteCourseEnrollmentWhatsApp } from "@/data/publicLinks";
-import { detectTrafficSource, submitLead } from "@/lib/leads";
+import { BLACK_FRIDAY_LEAD_SOURCE } from "@/lib/blackFriday";
+import { submitLead } from "@/lib/leads";
+import RemoteBlackFridayCountdown from "@/components/cours-distance/RemoteBlackFridayCountdown";
 import { trackCourseDistanceLeadSuccess } from "@/lib/metaPixel";
 
 function splitFullName(full: string): { nom: string; prenom: string } {
@@ -55,7 +57,7 @@ export default function RemoteEnrollmentSection() {
         telephone: phone,
         filiere: "—",
         ville: city,
-        source: detectTrafficSource(),
+        source: BLACK_FRIDAY_LEAD_SOURCE,
         page: window.location.pathname,
         company,
         formOpenedAt: openedAt.current,
@@ -98,6 +100,7 @@ export default function RemoteEnrollmentSection() {
               <span className="text-lg font-black text-gold sm:text-xl">{t.pricing.currentPrice}</span>
             </div>
           </div>
+          <RemoteBlackFridayCountdown labels={t.pricing.countdown} />
         </div>
 
         <div className="px-5 py-8 sm:px-8 sm:py-10">

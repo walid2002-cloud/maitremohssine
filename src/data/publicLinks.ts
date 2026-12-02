@@ -28,6 +28,7 @@ export function getRemoteCourseEnrollmentWhatsApp(data: {
   ville: string;
 }): string {
   const lines = [
+    "BLACK FRIDAY",
     "Bonjour, je souhaite m'inscrire aux Cours à Distance.",
     `Nom : ${data.fullName}`,
     `WhatsApp : ${data.telephone}`,
