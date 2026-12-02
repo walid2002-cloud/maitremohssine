@@ -16,7 +16,7 @@ export const WHATSAPP_NUMBER = "212708457935";
 /** Ligne WhatsApp dédiée aux inscriptions cours à distance (flyer promo). */
 export const REMOTE_COURSE_WHATSAPP = "212708457935";
 
-const REMOTE_COURSE_PROMO_WHATSAPP_MESSAGE = "PROMO";
+const REMOTE_COURSE_PROMO_WHATSAPP_MESSAGE = "BLACK FRIDAY";
 
 export function getRemoteCoursePromoWhatsAppLink(): string {
   return `https://wa.me/${REMOTE_COURSE_WHATSAPP}?text=${encodeURIComponent(REMOTE_COURSE_PROMO_WHATSAPP_MESSAGE)}`;
