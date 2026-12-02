@@ -19,8 +19,8 @@ import {
 } from "@/lib/metaPixel";
 import { Button } from "@/components/ui/button";
 
-const PROMO_IMAGE = "/images/black-friday-1bac-popup.png";
-const SESSION_KEY = "maitreMohssinePromoSeen";
+const PROMO_IMAGE = "/images/black-friday-1bac-popup.png?v=bf2025";
+const SESSION_KEY = "maitreMohssinePromoBlackFriday2025";
 const OPEN_DELAY_MS = 700;
 
 const fieldClass =
